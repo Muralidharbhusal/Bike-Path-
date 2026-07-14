@@ -11,7 +11,7 @@ on a 4-class Roboflow dataset (`bike-path-objects`, v2):
 | `Pothole` | Surface cavity/pothole |
 
 Base model: `yolov8m.pt` (Ultralytics YOLOv8, medium). Training is
-precision-oriented — tuned for a small (~9k image), class-imbalanced,
+precision-oriented — tuned for a small (~9k image),
 visually-similar-class dataset where false positives are more costly than
 missed detections.
 
