@@ -47,12 +47,6 @@ On the cluster, use `sbatch train.sh` instead.
 python test.py
 ```
 
-> ⚠️ **Security note:** [train.sh](train.sh) has a real API key typed
-> directly into the file, which means anyone who sees it can use your
-> Roboflow account. Generate a new key in Roboflow to replace it, and update
-> the script to read the key from the environment (step 2 above) rather than
-> hardcoding it.
-
 ## How good is the model right now?
 
 Think of it in two numbers:
