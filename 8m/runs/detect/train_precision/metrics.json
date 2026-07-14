@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-06-01T17:12:11",
+  "model": "yolov8m.pt",
+  "epochs": 200,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "image_size": 640,
+  "dataset": "bike-path-objects",
+  "dataset_version": 2,
+  "num_classes": 4,
+  "class_names": [
+    "Barrier",
+    "Crack",
+    "Debris",
+    "Pothole"
+  ],
+  "single_cls": false
+}

@@ -1,0 +1,8 @@
+.DS_Store
+
+# Model weights — large binaries, don't belong in git history
+*.pt
+
+# Training logs
+*.out
+*.err

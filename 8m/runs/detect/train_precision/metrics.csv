@@ -1,0 +1,2 @@
+timestamp,model,epochs,batch_size,learning_rate,image_size,dataset,dataset_version,num_classes,single_cls
+2026-06-01T17:12:11,yolov8m.pt,200,16,0.001,640,bike-path-objects,2,4,False
